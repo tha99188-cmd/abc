@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Olive & Ember restaurant — fresh food and warm hospitality.">
+  <title>Olive & Ember | Restaurant</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <div class="announcement">FRESH INGREDIENTS · SEASONAL MENUS · GOOD COMPANY</div>
+
+  <header class="site-header">
+    <a class="logo" href="#home">olive <span>&</span> ember.</a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <nav class="navigation" id="navigation">
+      <a href="#story">Our story</a>
+      <a href="#menu">Menu</a>
+      <a href="#visit">Visit us</a>
+    </nav>
+    <a class="button header-button" href="#visit">Book a table</a>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">A little taste of something special</p>
+        <h1>Good food.<br>Good mood.</h1>
+        <p class="hero-description">Seasonal ingredients, thoughtful cooking, and a welcoming table. Come as you are — leave a little happier.</p>
+        <a class="button" href="#menu">Explore our menu</a>
+      </div>
+      <div class="hero-image" role="img" aria-label="Beautifully presented restaurant meal"></div>
+    </section>
+
+    <section class="intro section" id="story">
+      <p class="eyebrow">Welcome to Olive & Ember</p>
+      <h2>Made with care.<br>Served with heart.</h2>
+      <p>We believe the best meals are about more than what’s on the plate. They’re about fresh, honest ingredients, familiar flavours with a little creativity, and sharing something lovely with the people around you.</p>
+    </section>
+
+    <section class="menu-section section" id="menu">
+      <div class="section-heading">
+        <p class="eyebrow">From our kitchen</p>
+        <h2>Guest favourites</h2>
+        <p>Freshly prepared favourites, made for sharing.</p>
+      </div>
+      <div class="menu-grid" id="menuGrid"></div>
+    </section>
+
+    <section class="experience">
+      <div class="experience-image" role="img" aria-label="Warm restaurant interior"></div>
+      <div class="experience-copy">
+        <p class="eyebrow">Gather around</p>
+        <h2>More than a meal.<br>A moment to savour.</h2>
+        <p>Whether it’s a catch-up with friends, a family celebration, or a quiet dinner for two, there’s always a place for you at our table.</p>
+        <a class="button button-light" href="#visit">Plan your visit</a>
+      </div>
+    </section>
+
+    <section class="visit section" id="visit">
+      <p class="eyebrow">Come say hello</p>
+      <h2>We saved you a seat.</h2>
+      <div class="visit-grid">
+        <div><h3>Find us</h3><p>123 Market Street<br>Chandigarh, India</p></div>
+        <div><h3>Opening hours</h3><p>Monday – Sunday<br>12:00 PM – 10:30 PM</p></div>
+        <div><h3>Reservations</h3><p>+91 98765 43210<br>hello@oliveandember.in</p></div>
+      </div>
+      <button class="button" id="reserveButton">Call to reserve</button>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <strong>olive & ember.</strong>
+    <span>© <span id="year"></span> Olive & Ember · Made for good times</span>
+  </footer>
+</body>
+</html>
